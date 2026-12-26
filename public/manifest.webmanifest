@@ -2,9 +2,9 @@
   "name": "Daily Use Tool",
   "short_name": "Daily Tool",
   "description": "Tasks, expenses, barcode/QR, PDF tools, calendar, assistant and more — in one app.",
-  "id": "/",
-  "start_url": "/?source=pwa",
-  "scope": "/",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#F3F5F6",
@@ -17,8 +17,8 @@
     { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Assistant", "short_name": "Assistant", "url": "/?go=tool23", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "To-Do", "short_name": "Tasks", "url": "/?go=tool7", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "Expenses", "short_name": "Expenses", "url": "/?go=tool8", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+    { "name": "Assistant", "short_name": "Assistant", "url": "./?go=tool23", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "To-Do", "short_name": "Tasks", "url": "./?go=tool7", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Expenses", "short_name": "Expenses", "url": "./?go=tool8", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }

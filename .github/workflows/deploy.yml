@@ -1,8 +1,6 @@
 name: Deploy to Cloudflare Pages
 on:
-  push:
-    branches: [main]
-  workflow_dispatch:
+  workflow_dispatch:   # Cloudflare deploy ab sirf haath se (GitHub Pages use ho raha hai)
 jobs:
   deploy:
     runs-on: ubuntu-latest
