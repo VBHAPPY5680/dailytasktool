@@ -39,4 +39,5 @@ Sandbox cannot reach Supabase/Cloudflare/most hosts; fetch to external CDNs fail
 
 ## Token-saving habits
 - Never `cat`/Read the full index.html. Use grep/sed ranges. Batch independent commands in one call.
+- User said: no need to send/show images (screenshots) for every task. Verify with DOM/text checks in Playwright; take a screenshot only for a real visual bug, and don't attach images to replies unless asked.
 - Reuse tests; don't rewrite them. Keep replies short; show only what the user must act on.
