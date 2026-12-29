@@ -3,146 +3,146 @@
 Use: `grep -n "function NAME" public/index.html` then `sed -n START,+40p`. Do NOT read the whole file.
 
 ## Build blocks / sections (JS comments)
-- L1940: <!-- ===================== CHOOSER SCREEN ===================== -->
-- L1993: <!-- ===================== TOOL 1: SKU TEXT EXPANDER ===================== -->
-- L2108: <!-- ===================== TOOL 2: EXCEL + BARCODE/QR ===================== -->
-- L2196: <!-- ===================== TOOL 3: QC + BARCODE MODULE ===================== -->
-- L2272: <!-- ===================== TOOL 4: IMAGE LINK -> IMAGE (EXCEL) ===================== -->
-- L2348: <!-- ===================== TOOL 5: BARCODE + QR GENERATOR (SYNCED) ===================== -->
-- L2400: <!-- ===================== TOOL 6: SCAN TO VERIFY ===================== -->
-- L2419: <!-- ===================== TOOL 7: DAILY TO-DO TRACKER ===================== -->
-- L2442: <!-- ===================== TOOL 8: EXPENSE TRACKER ===================== -->
-- L2468: <!-- ===================== TOOL 9: UNIT & CURRENCY CONVERTER ===================== -->
-- L2491: <!-- ===================== TOOL 10: DATE & AGE CALCULATOR ===================== -->
-- L2520: <!-- ===================== TOOL 11: PASSWORD GENERATOR ===================== -->
-- L2543: <!-- ===================== TOOL 12: TEXT UTILITIES ===================== -->
-- L2566: <!-- ===================== TOOL 13: QR GENERATOR (GENERAL) ===================== -->
-- L2603: <!-- ===================== TOOL 14: HABIT TRACKER ===================== -->
-- L2616: <!-- ===================== TOOL 15: REMINDER TOOL ===================== -->
-- L2631: <!-- ===================== TOOL 16: PDF TOOLS ===================== -->
-- L2830: <!-- ===================== TOOL 17: CALENDAR 2026 ===================== -->
-- L2867: <!-- ===================== TOOL 18: CALCULATOR ===================== -->
-- L2903: <!-- ===================== TOOL 19: FILE & IMAGE CONVERTERS ===================== -->
-- L2997: <!-- ===================== TOOL 20: NOTES ===================== -->
-- L3013: <!-- ===================== TOOL 21: CONTACTS ===================== -->
-- L3031: <!-- ===================== TOOL 22: FILE VAULT ===================== -->
-- L3047: <!-- ===================== TOOL 23: ASSISTANT ===================== -->
-- L3101: <!-- ===================== TOOL 24: COURIER TRACKER ===================== -->
-- L3166: <!-- ===================== TOOL 25: WEATHER ===================== -->
-- L3185: <!-- ===================== HUB: WORLD & LANGUAGE ===================== -->
-- L3199: <!-- ===================== TOOL 26: WORLD CLOCK ===================== -->
-- L3223: <!-- ===================== TOOL 27: WORLD MAP ===================== -->
-- L3242: <!-- ===================== TOOL 28: GRAMMAR CHECK ===================== -->
-- L3261: <!-- ===================== TOOL 32: DUKAAN HISAAB ===================== -->
-- L3285: <!-- ===================== TOOL 33: PERIOD TRACKER ===================== -->
-- L3343: <!-- ===================== TOOL 31: COMPASS ===================== -->
-- L3389: <!-- ===================== TOOL 29: DICTIONARY ===================== -->
-- L3713: <!-- ===================== TOOL 30: CHAT ===================== -->
-- L3754: <!-- ===================== HUB: SKU & BARCODE TOOLS ===================== -->
-- L3768: <!-- ===================== HUB: DAILY UTILITIES ===================== -->
-- L3813: <!-- ===================== HUB: DOCUMENTS & PLANNING ===================== -->
-- L3824: <!-- ===================== ACCOUNT (LOGIN / CLOUD SYNC) ===================== -->
-- L4866: <!-- ===================== SETTINGS ===================== -->
-- L4978: <!-- ===================== ADMIN PANEL ===================== -->
-- L5167: /* ===================== BUILD 32: themes, languages, apps & Google connect ===================== */
-- L5717: /* ===================== BUILD 33: Whisper voice + local Smart AI (Ollama / WebLLM) ===================== */
-- L5898: /* ===================== BUILD 35: voice v2, new-chat fix, sidebar auto-hide, Home modules ===================
-- L5972: /* ===================== BUILD 37: login gate (login first, then Assistant) ===================== */
-- L6007: /* ===================== BUILD 38: cartoon animations, Home layout (admin), profile photo ====================
-- L6145: /* ===================== BUILD 39: arrange modules (sidebar order) ===================== */
-- L6184: /* ===================== BUILD 41: sidebar — har module category-wise (collapsible) ===================== */
-- L6226: /* ===================== BUILD 39: Period Tracker (tool33) ===================== */
-- L6395: /* ===================== BUILD 42 ===================== */
-- L7211: /* ===================== BUILD 44: clean view + Home "Sab modules" ===================== */
-- L7242: /* ===================== BUILD 45: Assistant — commands for every module ===================== */
-- L7376: /* ===================== BUILD 46: WhatsApp-style Home + Assistant chat ===================== */
-- L7423: /* ===================== BUILD 47: sidebar — all modules inside one "Modules" group; Home without module short
-- L10158: /* ===================== TOOL 1: SKU TEXT EXPANDER ===================== */
-- L10526: /* ===================== TOOL 2: EXCEL + BARCODE/QR ===================== */
-- L10947: /* ===================== TOOL 3: QC + BARCODE MODULE ===================== */
-- L11229: /* ===================== TOOL 4: IMAGE LINK -> IMAGE (EXCEL) ===================== */
-- L11616: /* ===================== TOOL 5: BARCODE + QR GENERATOR (SYNCED) ===================== */
-- L11859: /* ===================== TOOL 7: DAILY TO-DO TRACKER ===================== */
-- L11910: /* ===================== TOOL 8: EXPENSE TRACKER ===================== */
-- L11957: /* ===================== TOOL 9: UNIT & CURRENCY CONVERTER ===================== */
-- L12014: /* ===================== TOOL 10: DATE & AGE CALCULATOR ===================== */
-- L12048: /* ===================== TOOL 11: PASSWORD GENERATOR ===================== */
-- L12085: /* ===================== TOOL 12: TEXT UTILITIES ===================== */
-- L12128: /* ===================== TOOL 13: QR GENERATOR (GENERAL) ===================== */
-- L12162: /* ===================== TOOL 14: HABIT TRACKER ===================== */
-- L12212: /* ===================== TOOL 15: REMINDER TOOL ===================== */
-- L12270: /* ===================== TOOL 16: PDF TOOLS ===================== */
-- L12613: /* ===================== TOOL 17: CALENDAR ===================== */
-- L12798: /* ===================== TOOL 18: CALCULATOR ===================== */
-- L12821: /* ===================== TOOL 19: FILE & IMAGE CONVERTERS ===================== */
-- L12984: /* ===================== PDF TOOLS ADD-ONS: COMPRESS & SIGN ===================== */
-- L13098: /* ===================== TOOL 20: NOTES ===================== */
-- L13129: /* ===================== TOOL 21: CONTACTS ===================== */
-- L13164: /* ===================== TOOL 22: FILE VAULT ===================== */
-- L13602: /* ===================== TOOL 23: ASSISTANT (local command engine + optional Claude) ===================== */
-- L14542: /* ===================== ASSISTANT v3: MORE TOOLS (sku, notes, expenses, holidays, calculators, translate...) 
-- L15799: /* ===================== BUILD 30: shop, facts, budget alerts, docs expiry, bill OCR, excel ==================
-- L16007: /* ===================== BUILD 27: day summary, mixed message, notifications, backup ===================== */
-- L16464: /* ===================== ASSISTANT: ALL-TOOLS COMMANDS ===================== */
-- L16773: /* ===================== TOOL 24: COURIER TRACKER ===================== */
+- L1948: <!-- ===================== CHOOSER SCREEN ===================== -->
+- L2001: <!-- ===================== TOOL 1: SKU TEXT EXPANDER ===================== -->
+- L2116: <!-- ===================== TOOL 2: EXCEL + BARCODE/QR ===================== -->
+- L2204: <!-- ===================== TOOL 3: QC + BARCODE MODULE ===================== -->
+- L2280: <!-- ===================== TOOL 4: IMAGE LINK -> IMAGE (EXCEL) ===================== -->
+- L2356: <!-- ===================== TOOL 5: BARCODE + QR GENERATOR (SYNCED) ===================== -->
+- L2408: <!-- ===================== TOOL 6: SCAN TO VERIFY ===================== -->
+- L2427: <!-- ===================== TOOL 7: DAILY TO-DO TRACKER ===================== -->
+- L2450: <!-- ===================== TOOL 8: EXPENSE TRACKER ===================== -->
+- L2476: <!-- ===================== TOOL 9: UNIT & CURRENCY CONVERTER ===================== -->
+- L2499: <!-- ===================== TOOL 10: DATE & AGE CALCULATOR ===================== -->
+- L2528: <!-- ===================== TOOL 11: PASSWORD GENERATOR ===================== -->
+- L2551: <!-- ===================== TOOL 12: TEXT UTILITIES ===================== -->
+- L2574: <!-- ===================== TOOL 13: QR GENERATOR (GENERAL) ===================== -->
+- L2611: <!-- ===================== TOOL 14: HABIT TRACKER ===================== -->
+- L2624: <!-- ===================== TOOL 15: REMINDER TOOL ===================== -->
+- L2639: <!-- ===================== TOOL 16: PDF TOOLS ===================== -->
+- L2838: <!-- ===================== TOOL 17: CALENDAR 2026 ===================== -->
+- L2875: <!-- ===================== TOOL 18: CALCULATOR ===================== -->
+- L2911: <!-- ===================== TOOL 19: FILE & IMAGE CONVERTERS ===================== -->
+- L3005: <!-- ===================== TOOL 20: NOTES ===================== -->
+- L3021: <!-- ===================== TOOL 21: CONTACTS ===================== -->
+- L3039: <!-- ===================== TOOL 22: FILE VAULT ===================== -->
+- L3055: <!-- ===================== TOOL 23: ASSISTANT ===================== -->
+- L3109: <!-- ===================== TOOL 24: COURIER TRACKER ===================== -->
+- L3174: <!-- ===================== TOOL 25: WEATHER ===================== -->
+- L3193: <!-- ===================== HUB: WORLD & LANGUAGE ===================== -->
+- L3207: <!-- ===================== TOOL 26: WORLD CLOCK ===================== -->
+- L3231: <!-- ===================== TOOL 27: WORLD MAP ===================== -->
+- L3250: <!-- ===================== TOOL 28: GRAMMAR CHECK ===================== -->
+- L3269: <!-- ===================== TOOL 32: DUKAAN HISAAB ===================== -->
+- L3293: <!-- ===================== TOOL 33: PERIOD TRACKER ===================== -->
+- L3351: <!-- ===================== TOOL 31: COMPASS ===================== -->
+- L3397: <!-- ===================== TOOL 29: DICTIONARY ===================== -->
+- L3721: <!-- ===================== TOOL 30: CHAT ===================== -->
+- L3762: <!-- ===================== HUB: SKU & BARCODE TOOLS ===================== -->
+- L3776: <!-- ===================== HUB: DAILY UTILITIES ===================== -->
+- L3821: <!-- ===================== HUB: DOCUMENTS & PLANNING ===================== -->
+- L3832: <!-- ===================== ACCOUNT (LOGIN / CLOUD SYNC) ===================== -->
+- L4874: <!-- ===================== SETTINGS ===================== -->
+- L4986: <!-- ===================== ADMIN PANEL ===================== -->
+- L5175: /* ===================== BUILD 32: themes, languages, apps & Google connect ===================== */
+- L5725: /* ===================== BUILD 33: Whisper voice + local Smart AI (Ollama / WebLLM) ===================== */
+- L5906: /* ===================== BUILD 35: voice v2, new-chat fix, sidebar auto-hide, Home modules ===================
+- L5980: /* ===================== BUILD 37: login gate (login first, then Assistant) ===================== */
+- L6015: /* ===================== BUILD 38: cartoon animations, Home layout (admin), profile photo ====================
+- L6153: /* ===================== BUILD 39: arrange modules (sidebar order) ===================== */
+- L6192: /* ===================== BUILD 41: sidebar — har module category-wise (collapsible) ===================== */
+- L6234: /* ===================== BUILD 39: Period Tracker (tool33) ===================== */
+- L6403: /* ===================== BUILD 42 ===================== */
+- L7219: /* ===================== BUILD 44: clean view + Home "Sab modules" ===================== */
+- L7250: /* ===================== BUILD 45: Assistant — commands for every module ===================== */
+- L7384: /* ===================== BUILD 46: WhatsApp-style Home + Assistant chat ===================== */
+- L7431: /* ===================== BUILD 47: sidebar — all modules inside one "Modules" group; Home without module short
+- L10216: /* ===================== TOOL 1: SKU TEXT EXPANDER ===================== */
+- L10584: /* ===================== TOOL 2: EXCEL + BARCODE/QR ===================== */
+- L11005: /* ===================== TOOL 3: QC + BARCODE MODULE ===================== */
+- L11287: /* ===================== TOOL 4: IMAGE LINK -> IMAGE (EXCEL) ===================== */
+- L11674: /* ===================== TOOL 5: BARCODE + QR GENERATOR (SYNCED) ===================== */
+- L11917: /* ===================== TOOL 7: DAILY TO-DO TRACKER ===================== */
+- L11968: /* ===================== TOOL 8: EXPENSE TRACKER ===================== */
+- L12015: /* ===================== TOOL 9: UNIT & CURRENCY CONVERTER ===================== */
+- L12072: /* ===================== TOOL 10: DATE & AGE CALCULATOR ===================== */
+- L12106: /* ===================== TOOL 11: PASSWORD GENERATOR ===================== */
+- L12143: /* ===================== TOOL 12: TEXT UTILITIES ===================== */
+- L12186: /* ===================== TOOL 13: QR GENERATOR (GENERAL) ===================== */
+- L12220: /* ===================== TOOL 14: HABIT TRACKER ===================== */
+- L12270: /* ===================== TOOL 15: REMINDER TOOL ===================== */
+- L12328: /* ===================== TOOL 16: PDF TOOLS ===================== */
+- L12671: /* ===================== TOOL 17: CALENDAR ===================== */
+- L12856: /* ===================== TOOL 18: CALCULATOR ===================== */
+- L12879: /* ===================== TOOL 19: FILE & IMAGE CONVERTERS ===================== */
+- L13042: /* ===================== PDF TOOLS ADD-ONS: COMPRESS & SIGN ===================== */
+- L13156: /* ===================== TOOL 20: NOTES ===================== */
+- L13187: /* ===================== TOOL 21: CONTACTS ===================== */
+- L13222: /* ===================== TOOL 22: FILE VAULT ===================== */
+- L13660: /* ===================== TOOL 23: ASSISTANT (local command engine + optional Claude) ===================== */
+- L14600: /* ===================== ASSISTANT v3: MORE TOOLS (sku, notes, expenses, holidays, calculators, translate...) 
+- L15857: /* ===================== BUILD 30: shop, facts, budget alerts, docs expiry, bill OCR, excel ==================
+- L16065: /* ===================== BUILD 27: day summary, mixed message, notifications, backup ===================== */
+- L16522: /* ===================== ASSISTANT: ALL-TOOLS COMMANDS ===================== */
+- L16831: /* ===================== TOOL 24: COURIER TRACKER ===================== */
 
 ## <style id=...> blocks
-- L1128: proTheme
-- L1399: asFinal
-- L1473: asThemes
-- L1506: b35css
-- L1542: b36css
-- L1563: b37css
-- L1601: b38css
-- L1694: b47css
-- L1703: b46css
-- L1748: b44css
-- L1757: b42css
-- L1779: b41css
-- L1790: b39css
+- L1136: proTheme
+- L1407: asFinal
+- L1481: asThemes
+- L1514: b35css
+- L1550: b36css
+- L1571: b37css
+- L1609: b38css
+- L1702: b47css
+- L1711: b46css
+- L1756: b44css
+- L1765: b42css
+- L1787: b41css
+- L1798: b39css
 
 ## Tool panels (HTML)
-- L1941: #chooser
-- L1994: #tool1
-- L2109: #tool2
-- L2197: #tool3
-- L2273: #tool4
-- L2349: #tool5
-- L2401: #tool6
-- L2420: #tool7
-- L2443: #tool8
-- L2469: #tool9
-- L2492: #tool10
-- L2521: #tool11
-- L2544: #tool12
-- L2567: #tool13
-- L2604: #tool14
-- L2617: #tool15
-- L2632: #tool16
-- L2831: #tool17
-- L2868: #tool18
-- L2904: #tool19
-- L2998: #tool20
-- L3014: #tool21
-- L3032: #tool22
-- L3048: #tool23
-- L3102: #tool24
-- L3167: #tool25
-- L3186: #hubWorld
-- L3200: #tool26
-- L3224: #tool27
-- L3243: #tool28
-- L3262: #tool32
-- L3286: #tool33
-- L3344: #tool31
-- L3390: #tool29
-- L3714: #tool30
-- L3755: #hubSku
-- L3769: #hubUtils
-- L3814: #hubDocs
-- L3825: #accountPanel
-- L4867: #settingsPanel
-- L4979: #adminPanel
+- L1949: #chooser
+- L2002: #tool1
+- L2117: #tool2
+- L2205: #tool3
+- L2281: #tool4
+- L2357: #tool5
+- L2409: #tool6
+- L2428: #tool7
+- L2451: #tool8
+- L2477: #tool9
+- L2500: #tool10
+- L2529: #tool11
+- L2552: #tool12
+- L2575: #tool13
+- L2612: #tool14
+- L2625: #tool15
+- L2640: #tool16
+- L2839: #tool17
+- L2876: #tool18
+- L2912: #tool19
+- L3006: #tool20
+- L3022: #tool21
+- L3040: #tool22
+- L3056: #tool23
+- L3110: #tool24
+- L3175: #tool25
+- L3194: #hubWorld
+- L3208: #tool26
+- L3232: #tool27
+- L3251: #tool28
+- L3270: #tool32
+- L3294: #tool33
+- L3352: #tool31
+- L3398: #tool29
+- L3722: #tool30
+- L3763: #hubSku
+- L3777: #hubUtils
+- L3822: #hubDocs
+- L3833: #accountPanel
+- L4875: #settingsPanel
+- L4987: #adminPanel
 
 ## Functions (first 700, by line)
-loadScriptOnce@5158, asLoadCfg@5174, asSaveCfg@5175, asSetCfg@5176, asUser@5182, asUserSet@5183, asTheme@5184, asLang@5185, asTrText@5412, asTr@5421, asDevTr@5445, asIn@5460, asVoiceLang@5466, asApps@5499, asAppUrl@5505, asAppLink@5506, asFindApp@5507, botV9Apps@5512, asAutoOpen@5529, ggLoad@5534, ggOn@5535, ggConnect@5536, ggDisconnect@5551, ggApi@5552, ggNeed@5559, ggHdr@5560, ggB64@5561, ggBody@5562, ggInbox@5563, ggRead@5570, ggPendHtml@5576, ggCancel@5582, ggConfirm@5583, ggAgenda@5600, botV9Google@5605, botV9@5633, asApply@5646, asPickersHtml@5660, asPickersRefresh@5667, asConnRefresh@5668, asConnHtml@5669, asConnOpen@5680, asConnClose@5685, admAsInit@5689, admAsMark@5702, admAsPick@5703, admAsSave@5704, admAsConnSave@5708, asSet@5720, asSetSave@5721, asDesktop@5722, asVoiceEngine@5723, asLlmProv@5724, whStatus@5728, whLoad@5729, whRecord@5744, whTranscribe@5767, vsStartWhisper@5772, llmChat@5797, llmParse@5819, llmSys@5824, botLLM@5845, aiSetHtml@5867, aiSetChange@5881, aiSetTest@5887, asSetOpen@5893, asSetClose@5894, aiSetInit@5895, vsBeep@5900, vsAutoOn@5901, vsAutoSet@5902, vsEngSet@5903, vsRenderExtra@5909, vsRetry@5913, vsAfterFill@5914, botUnbusy@5921, hmGet@5936, hmSet@5937, hmAvail@5938, hmName@5939, hmRender@5940, hmEditToggle@5953, hmRemove@5954, hmMove@5955, hmToggle@5956, hmPickerFill@5957, hmPicker@5962, hmPickerClose@5967, gateGuestOk@5973, gateMount@5974, gateSync@5985, gateLand@5998, gateGuest@6003, anHtml@6022, ui38Load@6026, ui38Save@6027, ui38Set@6028, ui38Apply@6039, hlApply@6045, uiBusy@6057, anThinkHtml@6063, admAnInit@6074, admAnDraw@6075, admAnSel@6085, admAnSave@6090, admHlInit@6096, admHlDraw@6102, admHlMove@6118, admHlTog@6119, admHlMod@6120, admHlSave@6121, admHlReset@6122, admUi38Init@6123, avPhotoGet@6125, avPhotoPick@6126, avPhotoFile@6127, avPhotoRemove@6139, sbOrderGet@6146, sbGroups@6147, sbApply@6155, sbArrRender@6166, sbMove@6173, sbReset@6181, sbFoldGet@6185, sbFoldSet@6186, sbCatLinks@6187, sbFoldApply@6188, sbToggleCat@6199, sbFoldAll@6200, sbOpenFor@6201, pdAll@6232, pdSave@6233, pdSet@6234, pdPeriods@6235, pdLogs@6236, pdKey@6237, pdDate@6238, pdAdd@6239, pdDiff@6240, pdParts@6241, pdToday@6242, pdFmt@6243, pdEndOf@6244, pdInfo@6245, pdOngoing@6257, pdInit@6259, pdRender@6270, pdHero@6271, pdCal@6289, pdMonth@6306, pdStats@6307, pdHist@6313, pdStartAt@6319, pdEndAt@6326, pdStartToday@6332, pdDelPeriod@6333, pdOpenDay@6334, pdChips@6339, pdPickFlow@6345, pdPickMood@6346, pdPickSym@6347, pdSheetClose@6348, pdSaveDay@6349, pdDelDay@6354, pdSetChange@6355, pdCsv@6359, pdPinGet@6366, pdHash@6367, pdUnlock@6368, pdPinSet@6372, pdPinRemove@6376, botPeriod@6378, b42Esc@6397, b42Get@6398, b42Set@6399, pdRemCfg@6402, pdRemFill@6403, pdRemChange@6407, pdRemSent@6413, pdRemFire@6414, pdRemCheck@6422, pdRemTest@6433, stCollect@6441, stPush@6442, stApply@6451, xsSources@6471, xsLabel@6479, xsHay@6485, xsMark@6490, xsOpen@6491, xsClose@6492, xsRun@6493, xsSel@6511, xsGo@6512, hwCfg@6526, hwPickRender@6527, hwSet@6531, hwBuild@6532, ulGet@6554, T42@6555, ulTr@7172, ulApply@7179, ulSet@7199, ulPickRender@7200, hintsShow@7212, hintsApply@7213, hintsSet@7214, haRender@7220, bmIso@7244, bmDate@7245, bmFind@7259, bmStreak@7260, bmOpen@7261, botMods@7262, waStyle@7378, waOn@7379, waPlain@7381, waTime@7382, waRender@7383, waHeadMount@7402, waHsRender@7409, waApply@7410, waSet@7411, sbModsClosed@7425, sbModsApply@7426, sbModsToggle@7433, tl@7448, chatRowsHome@7455, P@7492, save@7493, has@7494, tog@7495, esc@7500, sortFriends@7501, visible@7507, tickHtml@7517, cfWhen@7518, filterBar@7539, cfRefresh@7547, esc@7664, mount@7665, ensurePdfLibs@7704, accAll@7738, accIsAdmin@7739, accBlocked@7740, accExpand@7741, accMine@7742, accAsstOnly@7743, canAccess@7744, accRawCan@7748, accCacheLoad@7758, accCacheSave@7763, accToast@7772, accDenied@7777, accEsc@7782, accToolMap@7783, accApply@7792, accRenderHome@7819, accRenderAccount@7836, accSendRequest@7855, accClaimAdmin@7864, accLoadPublic@7871, accRefresh@7888, accAfterLogin@7901, accReady@7905, updateTopChrome@7922, showTool@7927, updateHomeGreeting@7968, showChooser@7981, navGo@8000, setActiveSidebarLink@8004, toggleSidebar@8009, closeSidebar@8013, filterSidebarNav@8022, saveSetting@8039, loadSetting@8042, authStubClient@8052, isValidEmail@8086, setLastSynced@8090, showSyncError@8096, hideSyncError@8102, syncToCloud@8107, forceSyncAll@8138, pullFromCloud@8151, setAuthButtonsDisabled@8188, togglePasswordVisibility@8195, authSetMethod@8205, authSetMode@8206, authSubmit@8224, authMsg@8228, authErr@8236, authErr0@8237, authStrength@8257, authSignUp@8266, authSignIn@8286, authDiagBtn@8301, authDiagCopySql@8302, authDiag@8303, authResendConfirm@8338, authForgotPassword@8345, authPhoneE164@8355, authPhoneSubmit@8362, authCooldown@8367, authSendOtp@8373, authVerifyOtp@8391, authPhoneBack@8404, authWho@8408, authSignOut@8414, onAuthReady@8425, updateAuthUI@8453, admSet@8477, admDate@8478, admAgo@8479, admLevel@8482, admCan@8483, admApplyLevel@8484, admInit@8490, admTab@8498, admSetupWarn@8514, admLoadUsers@8520, admRenderStats@8529, admSearch@8534, admRenderUsers@8535, admChecks@8551, admSync@8559, admToggle@8565, admGroup@8566, admPreset@8567, admPresetBtns@8574, admEditor@8577, admOpen@8606, admSave@8607, admGenPw@8641, admRpc@8642, admNRoleChg@8647, admNewToggle@8648, admNewCreate@8663, admUpdateAcc@8672, admToggleStatus@8681, admForceLogout@8687, admResetMail@8691, admDeleteUser@8696, admClearReq@8705, admFetchData@8711, admViewData@8712, admDownload@8719, admDownloadUser@8720, admDeleteData@8723, admLoadCfg@8731, admRenderCfg@8740, admCfgSave@8746, admBytes@8753, admLoadDb@8754, admExportUsers@8777, admExportAll@8782, admBrowse@8785, errNoise@8799, errQueue@8806, errFlushQueue@8807, errHandle@8814, otaSupported@8831, otaState@8832, otaSave@8836, sha256hex@8837, otaDownload@8841, otaStore@8851, otaPrune@8852, otaUse@8855, otaBar@8861, otaCheck@8866, otaOk@8890, otaTrialBar@8893, otaRevertTrial@8896, otaInfoRender@8897, admModal@8910, admConfirmPwd@8925, admKB@8942, admLoadUpd@8943, admRelPick@8975, admRelPublish@8993, admRelTry@9008, admRelActivate@9014, admRelRollback@9019, admRelDelete@9024, admRelDownload@9030, admLoadCtrl@9036, admSetting@9052, admANameSave@9057, admAnnSave@9063, admMainSave@9068, admOffSave@9073, admLoadAudit@9080, admRenderAudit@9087, admAuditCsv@9097, guestTrace@9103, guestLog@9116, guestUI@9132, guestNoticeOk@9149, guestGoLogin@9150, admGuestTools@9154, admLoadGuests@9158, admRenderGuests@9169, admGuestBlock@9185, admGuestNote@9191, admGuestDelete@9198, admGuestPurge@9203, admGuestLogToggle@9208, admGuestCsv@9214, admErrBadge@9221, admLoadErr@9229, admErrFiltered@9236, admRenderErr@9242, admErrCopy@9252, admErrClear@9259, hcAdd@9268, hcAgo@9269, hcMB@9270, hcTry@9271, admLoadHealth@9272, admRenderHealth@9343, admHealthCopy@9358, admKeepWorker@9362, admKeepYaml@9365, admKeepaliveCard@9368, admCopyEl@9380, admKeepTest@9381, admLoadUsage@9394, admLoadTg@9413, admTgSave@9429, admTgTest@9435, admTgClear@9440, admLoadSec@9445, admRenderSec@9452, admGenCodes@9475, admMfaStart@9480, admMfaVerify@9494, admMfaShowCodes@9504, admMfaNewCodes@9513, admMfaOff@9517, admSetLevel@9527, mfaGateCheck@9535, mfaPrompt@9543, mfaVerify@9554, mfaRecovery@9569, mfaSignOut@9581, accAnnDismiss@9584, accMaintLogin@9585, accRenderBanners@9586, admTabGo@9605, toggleDarkMode@9608, toggleDarkModeFromAccount@9620, addHistory@9651, renderHistory@9656, triggerDownload@9664, qcSendPassToBQ@9676, sendListToBQ@9684, sendListToQC@9691, t1SendExpandedToBQ@9701, t1SendExpandedToQC@9702, t1SendReverseToBQ@9703, t1SendReverseToQC@9704, bqSendToQC@9705, scanSupported@9715, startScan@9717, scanLoop@9740, showScanResult@9752, stopScan@9762, resetTool6@9772, colLetter@9778, quickstartFileChosen@9789, routeQuickstartFile@9794, initQuickstartDrop@9823, sanitizeFilename@9835, skuToImage@9839, buildProxyUrl@9905, fetchImageAsDataUrl@9914, downloadImagesZip@9949, printLabelsWindow@9959, loadImgFromDataUrl@9979, combineTwoImages@9988, yieldToUI@10003, setProgress@10007, simpleCSVParse@10016, loadCSVAsWorkbook@10037, loadWorkbookFromFile@10046, applyFullTableStyle@10056, styleWorksheet@10076, renderRawSheetPreview@10108, genericGetSelectedRows@10136, t1ModeChange@10161, applyFormat@10167, expandOne@10186, generate@10196, copy@10221, downloadCSV@10227, resetTool1@10234, t1OnSheetChosen@10280, onRowModeChange1@10309, t1GetRows@10315, t1PreviewExcel@10323, t1GenerateExcel@10375, resetTool1Excel@10436, buildParser@10457, getActiveTemplate@10467, reverseGenerate@10474, reverseCopy@10510, reverseDownloadCSV@10516, onSheetChosen@10562, filterColumnList@10596, onRowModeChange@10604, getSelectedSkuColumns@10610, renderPerColumnTypes@10624, getTypeForColumn@10649, getSelectedRowNumbers@10654, collectOptions@10663, findDuplicateWarningsTool2@10670, previewSelection@10689, collectSelectionItemsTool2@10755, generateAndDownload@10767, downloadZipTool2@10853, printLabelsTool2@10889, resetTool2@10923, qcModeChange@10950, qcUpdateSimpleCount@10957, qcAddSimple@10962, qcParse@10977, qcEncodedValue@11003, qcCollectOptions@11008, qcProcess@11016, qcFilter@11076, qcGenerateExcel@11084, qcDownloadZip@11159, qcPrintLabels@11189, resetTool3@11218, onSheetChosen4@11265, renderLinkOutputMap@11301, getOutputColumnForLink@11328, filterColumnList4@11339, onRowModeChange4@11347, getSelectedLinkColumns@11353, getCellLinkText@11357, getSelectedRowNumbers4@11367, collectSelectionItemsTool4@11373, previewImagesTool4@11385, generateImagesTool4@11451, downloadZipTool4@11542, printImagesTool4@11573, resetTool4@11602, bqModeChange@11619, bqUpdateSimpleCount@11626, bqAddSimple@11631, bqCollectOptions@11640, bqProcess@11647, bqDownloadExcel@11700, bqDownloadZip@11765, bqPrintLabels@11776, resetTool5@11791, lsGet@11801, lsSet@11804, dutBackupBuild@11810, exportAllData@11815, dutRestore@11820, importAllData@11830, todoGetAll@11861, todoSaveAll@11862, todoAdd@11864, todoToggle@11874, todoDelete@11881, todoClearDone@11885, todoFilter@11889, todoRender@11895, expGetAll@11911, expSaveAll@11912, expAdd@11914, expDelete@11927, expClearAll@11931, expRender@11936, convTypeChange@11967, convGo@11990, dateModeChange@12015, calcAge@12021, calcDiff@12033, calcAdd@12040, pwGenerate@12049, pwCopy@12063, pwCheckStrength@12069, txtUpper@12086, txtLower@12087, txtTitle@12088, txtDedupe@12093, txtTrim@12104, txtCount@12109, txtFindReplace@12114, txtCopy@12122, qrGenTypeChange@12129, qrGenGenerate@12136, habitGetAll@12163, habitSaveAll@12164, habitAdd@12165, habitDelete@12174, habitToggleDay@12178, habitLast7Dates@12185, habitRender@12194, remSaveAll@12215, remAdd@12216, remDelete@12227, remRender@12232, remBeep@12239, remCheck@12249, escapeXml@12275, buildMinimalDocx@12279, pdfToWordGo@12291, pdfToExcelGo@12325, pdfShowSub@12368, parsePageRange@12377, pdfMergeGo@12401, pdfSplitGo@12435, pdfDeleteGo@12465, pdfRearrangeGo@12501, pdfToJpgGo@12521, jpgToPdfGo@12550, pdfMetaGo@12599, calGetEventsForYear@12652, calGetTasks@12662, calSaveTasks@12663, calAddTask@12665, calDeleteTask@12679, calParseFlexibleDate@12684, calImportCSV@12695, calRender@12729, calcInput@12800, fileShowSub@12822, zipGo@12836, imgResizeGo@12909, imgCompressGo@12939, imgConvertGo@12953, pdfCompressGo@12985, getPos@13033, start@13039, move@13040, end@13041, sigClear@13050, pdfSignGo@13069, notesGetAll@13099, notesSaveAll@13100, noteAdd@13101, noteDelete@13112, notesRender@13116, contactsGetAll@13130, contactsSaveAll@13131, contactAdd@13132, contactDelete@13144, contactsRender@13148, vaultGetAll@13165, vaultSaveAll@13166, vaultDeriveKey@13168, vaultToB64@13176, vaultFromB64@13177, vaultEncryptAndSave@13179, vaultDelete@13222, vaultDecryptAndDownload@13228, vaultRender@13244, getBudget@13254, saveBudget@13255, getCurrentMonthTotal@13261, renderBudgetBar@13268, renderHomeDashboard@13286, homeChip@13328, homeCountUp@13334, dirDigits@13369, dirNorm@13370, dirByName@13371, dirByNumber@13375, dirCall@13381, homeBotMic@13384, gsRecent@13385, gsSaveRecent@13386, gsHi@13387, gsIsCommand@13393, gsLev@13397, gsFuzzyTool@13399, gsCalc@13405, gsInstant@13411, gsToast@13421, gsClearRecent@13422, gsItems@13423, gsPickFiles@13474, gsFilesChosen@13475, gsTray@13480, gsFileRemove@13486, gsShow@13487, gsFileActionsHtml@13492, gsClearFiles@13496, gsRunFile@13497, gsRunCommand@13506, gsInput@13527, gsMove@13540, gsKey@13546, gsPick@13551, gsSubmit@13552
+loadScriptOnce@5166, asLoadCfg@5182, asSaveCfg@5183, asSetCfg@5184, asUser@5190, asUserSet@5191, asTheme@5192, asLang@5193, asTrText@5420, asTr@5429, asDevTr@5453, asIn@5468, asVoiceLang@5474, asApps@5507, asAppUrl@5513, asAppLink@5514, asFindApp@5515, botV9Apps@5520, asAutoOpen@5537, ggLoad@5542, ggOn@5543, ggConnect@5544, ggDisconnect@5559, ggApi@5560, ggNeed@5567, ggHdr@5568, ggB64@5569, ggBody@5570, ggInbox@5571, ggRead@5578, ggPendHtml@5584, ggCancel@5590, ggConfirm@5591, ggAgenda@5608, botV9Google@5613, botV9@5641, asApply@5654, asPickersHtml@5668, asPickersRefresh@5675, asConnRefresh@5676, asConnHtml@5677, asConnOpen@5688, asConnClose@5693, admAsInit@5697, admAsMark@5710, admAsPick@5711, admAsSave@5712, admAsConnSave@5716, asSet@5728, asSetSave@5729, asDesktop@5730, asVoiceEngine@5731, asLlmProv@5732, whStatus@5736, whLoad@5737, whRecord@5752, whTranscribe@5775, vsStartWhisper@5780, llmChat@5805, llmParse@5827, llmSys@5832, botLLM@5853, aiSetHtml@5875, aiSetChange@5889, aiSetTest@5895, asSetOpen@5901, asSetClose@5902, aiSetInit@5903, vsBeep@5908, vsAutoOn@5909, vsAutoSet@5910, vsEngSet@5911, vsRenderExtra@5917, vsRetry@5921, vsAfterFill@5922, botUnbusy@5929, hmGet@5944, hmSet@5945, hmAvail@5946, hmName@5947, hmRender@5948, hmEditToggle@5961, hmRemove@5962, hmMove@5963, hmToggle@5964, hmPickerFill@5965, hmPicker@5970, hmPickerClose@5975, gateGuestOk@5981, gateMount@5982, gateSync@5993, gateLand@6006, gateGuest@6011, anHtml@6030, ui38Load@6034, ui38Save@6035, ui38Set@6036, ui38Apply@6047, hlApply@6053, uiBusy@6065, anThinkHtml@6071, admAnInit@6082, admAnDraw@6083, admAnSel@6093, admAnSave@6098, admHlInit@6104, admHlDraw@6110, admHlMove@6126, admHlTog@6127, admHlMod@6128, admHlSave@6129, admHlReset@6130, admUi38Init@6131, avPhotoGet@6133, avPhotoPick@6134, avPhotoFile@6135, avPhotoRemove@6147, sbOrderGet@6154, sbGroups@6155, sbApply@6163, sbArrRender@6174, sbMove@6181, sbReset@6189, sbFoldGet@6193, sbFoldSet@6194, sbCatLinks@6195, sbFoldApply@6196, sbToggleCat@6207, sbFoldAll@6208, sbOpenFor@6209, pdAll@6240, pdSave@6241, pdSet@6242, pdPeriods@6243, pdLogs@6244, pdKey@6245, pdDate@6246, pdAdd@6247, pdDiff@6248, pdParts@6249, pdToday@6250, pdFmt@6251, pdEndOf@6252, pdInfo@6253, pdOngoing@6265, pdInit@6267, pdRender@6278, pdHero@6279, pdCal@6297, pdMonth@6314, pdStats@6315, pdHist@6321, pdStartAt@6327, pdEndAt@6334, pdStartToday@6340, pdDelPeriod@6341, pdOpenDay@6342, pdChips@6347, pdPickFlow@6353, pdPickMood@6354, pdPickSym@6355, pdSheetClose@6356, pdSaveDay@6357, pdDelDay@6362, pdSetChange@6363, pdCsv@6367, pdPinGet@6374, pdHash@6375, pdUnlock@6376, pdPinSet@6380, pdPinRemove@6384, botPeriod@6386, b42Esc@6405, b42Get@6406, b42Set@6407, pdRemCfg@6410, pdRemFill@6411, pdRemChange@6415, pdRemSent@6421, pdRemFire@6422, pdRemCheck@6430, pdRemTest@6441, stCollect@6449, stPush@6450, stApply@6459, xsSources@6479, xsLabel@6487, xsHay@6493, xsMark@6498, xsOpen@6499, xsClose@6500, xsRun@6501, xsSel@6519, xsGo@6520, hwCfg@6534, hwPickRender@6535, hwSet@6539, hwBuild@6540, ulGet@6562, T42@6563, ulTr@7180, ulApply@7187, ulSet@7207, ulPickRender@7208, hintsShow@7220, hintsApply@7221, hintsSet@7222, haRender@7228, bmIso@7252, bmDate@7253, bmFind@7267, bmStreak@7268, bmOpen@7269, botMods@7270, waStyle@7386, waOn@7387, waPlain@7389, waTime@7390, waRender@7391, waHeadMount@7410, waHsRender@7417, waApply@7418, waSet@7419, sbModsClosed@7433, sbModsApply@7434, sbModsToggle@7441, tl@7456, chatRowsHome@7463, P@7500, save@7501, has@7502, tog@7503, esc@7508, sortFriends@7509, visible@7515, tickHtml@7525, cfWhen@7526, filterBar@7547, cfRefresh@7555, esc@7672, mount@7673, esc@7711, ov@7713, load@7714, status@7720, row@7721, render@7730, ensurePdfLibs@7762, accAll@7796, accIsAdmin@7797, accBlocked@7798, accExpand@7799, accMine@7800, accAsstOnly@7801, canAccess@7802, accRawCan@7806, accCacheLoad@7816, accCacheSave@7821, accToast@7830, accDenied@7835, accEsc@7840, accToolMap@7841, accApply@7850, accRenderHome@7877, accRenderAccount@7894, accSendRequest@7913, accClaimAdmin@7922, accLoadPublic@7929, accRefresh@7946, accAfterLogin@7959, accReady@7963, updateTopChrome@7980, showTool@7985, updateHomeGreeting@8026, showChooser@8039, navGo@8058, setActiveSidebarLink@8062, toggleSidebar@8067, closeSidebar@8071, filterSidebarNav@8080, saveSetting@8097, loadSetting@8100, authStubClient@8110, isValidEmail@8144, setLastSynced@8148, showSyncError@8154, hideSyncError@8160, syncToCloud@8165, forceSyncAll@8196, pullFromCloud@8209, setAuthButtonsDisabled@8246, togglePasswordVisibility@8253, authSetMethod@8263, authSetMode@8264, authSubmit@8282, authMsg@8286, authErr@8294, authErr0@8295, authStrength@8315, authSignUp@8324, authSignIn@8344, authDiagBtn@8359, authDiagCopySql@8360, authDiag@8361, authResendConfirm@8396, authForgotPassword@8403, authPhoneE164@8413, authPhoneSubmit@8420, authCooldown@8425, authSendOtp@8431, authVerifyOtp@8449, authPhoneBack@8462, authWho@8466, authSignOut@8472, onAuthReady@8483, updateAuthUI@8511, admSet@8535, admDate@8536, admAgo@8537, admLevel@8540, admCan@8541, admApplyLevel@8542, admInit@8548, admTab@8556, admSetupWarn@8572, admLoadUsers@8578, admRenderStats@8587, admSearch@8592, admRenderUsers@8593, admChecks@8609, admSync@8617, admToggle@8623, admGroup@8624, admPreset@8625, admPresetBtns@8632, admEditor@8635, admOpen@8664, admSave@8665, admGenPw@8699, admRpc@8700, admNRoleChg@8705, admNewToggle@8706, admNewCreate@8721, admUpdateAcc@8730, admToggleStatus@8739, admForceLogout@8745, admResetMail@8749, admDeleteUser@8754, admClearReq@8763, admFetchData@8769, admViewData@8770, admDownload@8777, admDownloadUser@8778, admDeleteData@8781, admLoadCfg@8789, admRenderCfg@8798, admCfgSave@8804, admBytes@8811, admLoadDb@8812, admExportUsers@8835, admExportAll@8840, admBrowse@8843, errNoise@8857, errQueue@8864, errFlushQueue@8865, errHandle@8872, otaSupported@8889, otaState@8890, otaSave@8894, sha256hex@8895, otaDownload@8899, otaStore@8909, otaPrune@8910, otaUse@8913, otaBar@8919, otaCheck@8924, otaOk@8948, otaTrialBar@8951, otaRevertTrial@8954, otaInfoRender@8955, admModal@8968, admConfirmPwd@8983, admKB@9000, admLoadUpd@9001, admRelPick@9033, admRelPublish@9051, admRelTry@9066, admRelActivate@9072, admRelRollback@9077, admRelDelete@9082, admRelDownload@9088, admLoadCtrl@9094, admSetting@9110, admANameSave@9115, admAnnSave@9121, admMainSave@9126, admOffSave@9131, admLoadAudit@9138, admRenderAudit@9145, admAuditCsv@9155, guestTrace@9161, guestLog@9174, guestUI@9190, guestNoticeOk@9207, guestGoLogin@9208, admGuestTools@9212, admLoadGuests@9216, admRenderGuests@9227, admGuestBlock@9243, admGuestNote@9249, admGuestDelete@9256, admGuestPurge@9261, admGuestLogToggle@9266, admGuestCsv@9272, admErrBadge@9279, admLoadErr@9287, admErrFiltered@9294, admRenderErr@9300, admErrCopy@9310, admErrClear@9317, hcAdd@9326, hcAgo@9327, hcMB@9328, hcTry@9329, admLoadHealth@9330, admRenderHealth@9401, admHealthCopy@9416, admKeepWorker@9420, admKeepYaml@9423, admKeepaliveCard@9426, admCopyEl@9438, admKeepTest@9439, admLoadUsage@9452, admLoadTg@9471, admTgSave@9487, admTgTest@9493, admTgClear@9498, admLoadSec@9503, admRenderSec@9510, admGenCodes@9533, admMfaStart@9538, admMfaVerify@9552, admMfaShowCodes@9562, admMfaNewCodes@9571, admMfaOff@9575, admSetLevel@9585, mfaGateCheck@9593, mfaPrompt@9601, mfaVerify@9612, mfaRecovery@9627, mfaSignOut@9639, accAnnDismiss@9642, accMaintLogin@9643, accRenderBanners@9644, admTabGo@9663, toggleDarkMode@9666, toggleDarkModeFromAccount@9678, addHistory@9709, renderHistory@9714, triggerDownload@9722, qcSendPassToBQ@9734, sendListToBQ@9742, sendListToQC@9749, t1SendExpandedToBQ@9759, t1SendExpandedToQC@9760, t1SendReverseToBQ@9761, t1SendReverseToQC@9762, bqSendToQC@9763, scanSupported@9773, startScan@9775, scanLoop@9798, showScanResult@9810, stopScan@9820, resetTool6@9830, colLetter@9836, quickstartFileChosen@9847, routeQuickstartFile@9852, initQuickstartDrop@9881, sanitizeFilename@9893, skuToImage@9897, buildProxyUrl@9963, fetchImageAsDataUrl@9972, downloadImagesZip@10007, printLabelsWindow@10017, loadImgFromDataUrl@10037, combineTwoImages@10046, yieldToUI@10061, setProgress@10065, simpleCSVParse@10074, loadCSVAsWorkbook@10095, loadWorkbookFromFile@10104, applyFullTableStyle@10114, styleWorksheet@10134, renderRawSheetPreview@10166, genericGetSelectedRows@10194, t1ModeChange@10219, applyFormat@10225, expandOne@10244, generate@10254, copy@10279, downloadCSV@10285, resetTool1@10292, t1OnSheetChosen@10338, onRowModeChange1@10367, t1GetRows@10373, t1PreviewExcel@10381, t1GenerateExcel@10433, resetTool1Excel@10494, buildParser@10515, getActiveTemplate@10525, reverseGenerate@10532, reverseCopy@10568, reverseDownloadCSV@10574, onSheetChosen@10620, filterColumnList@10654, onRowModeChange@10662, getSelectedSkuColumns@10668, renderPerColumnTypes@10682, getTypeForColumn@10707, getSelectedRowNumbers@10712, collectOptions@10721, findDuplicateWarningsTool2@10728, previewSelection@10747, collectSelectionItemsTool2@10813, generateAndDownload@10825, downloadZipTool2@10911, printLabelsTool2@10947, resetTool2@10981, qcModeChange@11008, qcUpdateSimpleCount@11015, qcAddSimple@11020, qcParse@11035, qcEncodedValue@11061, qcCollectOptions@11066, qcProcess@11074, qcFilter@11134, qcGenerateExcel@11142, qcDownloadZip@11217, qcPrintLabels@11247, resetTool3@11276, onSheetChosen4@11323, renderLinkOutputMap@11359, getOutputColumnForLink@11386, filterColumnList4@11397, onRowModeChange4@11405, getSelectedLinkColumns@11411, getCellLinkText@11415, getSelectedRowNumbers4@11425, collectSelectionItemsTool4@11431, previewImagesTool4@11443, generateImagesTool4@11509, downloadZipTool4@11600, printImagesTool4@11631, resetTool4@11660, bqModeChange@11677, bqUpdateSimpleCount@11684, bqAddSimple@11689, bqCollectOptions@11698, bqProcess@11705, bqDownloadExcel@11758, bqDownloadZip@11823, bqPrintLabels@11834, resetTool5@11849, lsGet@11859, lsSet@11862, dutBackupBuild@11868, exportAllData@11873, dutRestore@11878, importAllData@11888, todoGetAll@11919, todoSaveAll@11920, todoAdd@11922, todoToggle@11932, todoDelete@11939, todoClearDone@11943, todoFilter@11947, todoRender@11953, expGetAll@11969, expSaveAll@11970, expAdd@11972, expDelete@11985, expClearAll@11989, expRender@11994, convTypeChange@12025, convGo@12048, dateModeChange@12073, calcAge@12079, calcDiff@12091, calcAdd@12098, pwGenerate@12107, pwCopy@12121, pwCheckStrength@12127, txtUpper@12144, txtLower@12145, txtTitle@12146, txtDedupe@12151, txtTrim@12162, txtCount@12167, txtFindReplace@12172, txtCopy@12180, qrGenTypeChange@12187, qrGenGenerate@12194, habitGetAll@12221, habitSaveAll@12222, habitAdd@12223, habitDelete@12232, habitToggleDay@12236, habitLast7Dates@12243, habitRender@12252, remSaveAll@12273, remAdd@12274, remDelete@12285, remRender@12290, remBeep@12297, remCheck@12307, escapeXml@12333, buildMinimalDocx@12337, pdfToWordGo@12349, pdfToExcelGo@12383, pdfShowSub@12426, parsePageRange@12435, pdfMergeGo@12459, pdfSplitGo@12493, pdfDeleteGo@12523, pdfRearrangeGo@12559, pdfToJpgGo@12579, jpgToPdfGo@12608, pdfMetaGo@12657, calGetEventsForYear@12710, calGetTasks@12720, calSaveTasks@12721, calAddTask@12723, calDeleteTask@12737, calParseFlexibleDate@12742, calImportCSV@12753, calRender@12787, calcInput@12858, fileShowSub@12880, zipGo@12894, imgResizeGo@12967, imgCompressGo@12997, imgConvertGo@13011, pdfCompressGo@13043, getPos@13091, start@13097, move@13098, end@13099, sigClear@13108, pdfSignGo@13127, notesGetAll@13157, notesSaveAll@13158, noteAdd@13159, noteDelete@13170, notesRender@13174, contactsGetAll@13188, contactsSaveAll@13189, contactAdd@13190, contactDelete@13202, contactsRender@13206, vaultGetAll@13223, vaultSaveAll@13224, vaultDeriveKey@13226, vaultToB64@13234, vaultFromB64@13235, vaultEncryptAndSave@13237, vaultDelete@13280, vaultDecryptAndDownload@13286, vaultRender@13302, getBudget@13312, saveBudget@13313, getCurrentMonthTotal@13319, renderBudgetBar@13326, renderHomeDashboard@13344, homeChip@13386, homeCountUp@13392, dirDigits@13427, dirNorm@13428, dirByName@13429, dirByNumber@13433, dirCall@13439, homeBotMic@13442, gsRecent@13443, gsSaveRecent@13444, gsHi@13445, gsIsCommand@13451, gsLev@13455, gsFuzzyTool@13457, gsCalc@13463, gsInstant@13469, gsToast@13479, gsClearRecent@13480, gsItems@13481, gsPickFiles@13532, gsFilesChosen@13533, gsTray@13538, gsFileRemove@13544, gsShow@13545, gsFileActionsHtml@13550, gsClearFiles@13554, gsRunFile@13555

@@ -38,3 +38,19 @@ end $$;
 drop trigger if exists dut_profile_chat_defaults on public.profiles;
 create trigger dut_profile_chat_defaults before insert or update on public.profiles
   for each row execute function public.dut_profile_chat_defaults();
+
+-- 3) Contact list for the "New chat" screen: every account of the app (never exposes email)
+create or replace function public.list_contacts()
+returns table (id uuid, username text, display_name text)
+language sql security definer set search_path = public stable as $$
+  select p.id, p.username, p.display_name
+  from public.profiles p
+  where auth.uid() is not null
+    and p.username is not null
+    and p.id <> auth.uid()
+    and coalesce(p.status, 'active') not in ('blocked', 'disabled')
+  order by lower(coalesce(nullif(p.display_name, ''), p.username))
+  limit 500;
+$$;
+revoke all on function public.list_contacts() from public, anon;
+grant execute on function public.list_contacts() to authenticated;
