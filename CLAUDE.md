@@ -19,7 +19,7 @@ Backend: Supabase project `ilihekcqxmdcuctfodbw` (free tier -> can pause; if "Fa
 ## How to edit WITHOUT reading the file
 1. `grep -n "function NAME" public/index.html` or look in docs/MAP.md, then `sed -n START,+40p`.
 2. Make changes with a small Python patch script (`s.replace(old,new,1)` with `assert old in s`). New "build" code goes right before the line `asLoadCfg(); ggLoad();`.
-3. Wrap existing functions instead of rewriting: `(function(){const o=fn; fn=function(){const r=o.apply(this,arguments); /*extra*/ return r;};})();` (function declarations are reassignable; done for accApply, pullFromCloud, renderHomeDashboard, pdInit...).
+3. **One definition per function** (build 62): never wrap/reassign existing functions. Edit the function body in place (`grep -n "function NAME"` then `sed -n`). Check with: no `X = function` reassignments of declared functions, no duplicate `function X(`.
 4. Run `python3 tools/check.py`, then a Playwright test, then `tools/release.sh "what changed"`.
 
 ## Test login stub (page is gated until Supabase login)
