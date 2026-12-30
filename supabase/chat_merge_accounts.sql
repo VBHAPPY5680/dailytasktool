@@ -54,3 +54,30 @@ language sql security definer set search_path = public stable as $$
 $$;
 revoke all on function public.list_contacts() from public, anon;
 grant execute on function public.list_contacts() to authenticated;
+
+-- 4) Auto-contacts: every active account is automatically a friend of every other (no request/accept needed)
+insert into public.friendships (requester_id, addressee_id, status)
+select a.id, b.id, 'accepted'
+from public.profiles a
+join public.profiles b on a.id < b.id
+where coalesce(a.status,'active') not in ('blocked','disabled')
+  and coalesce(b.status,'active') not in ('blocked','disabled')
+on conflict do nothing;
+
+update public.friendships set status = 'accepted' where status = 'pending';
+
+create or replace function public.dut_auto_befriend()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if coalesce(new.status,'active') in ('blocked','disabled') then return new; end if;
+  insert into public.friendships (requester_id, addressee_id, status)
+  select new.id, p.id, 'accepted' from public.profiles p
+  where p.id <> new.id and coalesce(p.status,'active') not in ('blocked','disabled')
+    and not exists (select 1 from public.friendships f
+      where least(f.requester_id, f.addressee_id) = least(new.id, p.id)
+        and greatest(f.requester_id, f.addressee_id) = greatest(new.id, p.id));
+  return new;
+end $$;
+drop trigger if exists dut_auto_befriend on public.profiles;
+create trigger dut_auto_befriend after insert on public.profiles
+  for each row execute function public.dut_auto_befriend();
