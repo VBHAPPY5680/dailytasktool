@@ -1,6 +1,6 @@
 /* Daily Use Tool — service worker (offline support).
    Change VER whenever you want every phone to drop its old cache. */
-const VER = 'v35';
+const VER = 'v36';
 const OTA = 'dut-ota';          // admin-published app versions live here (kept across VER changes)
 const SHELL = 'dut-shell-' + VER;
 const RUNTIME = 'dut-rt-' + VER;
