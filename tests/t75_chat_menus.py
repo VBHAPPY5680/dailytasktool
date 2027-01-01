@@ -12,7 +12,7 @@ with sync_playwright() as p:
     pg.wait_for_timeout(300)
     pg.click('#waHome .wa-ib'); print('home menu', ev("[...document.querySelectorAll('#cfPop button')].map(b=>b.textContent.trim())")); pg.screenshot(path='/tmp/m1.png')
     pg.mouse.click(10,400); print('closed', ev("getComputedStyle(document.getElementById('cfPop')).display"))
-    pg.click('#waHome .chat-row.cf-r'); pg.wait_for_timeout(700); print('opened chat', ev("chatState().active"), 'room shown', ev("document.getElementById('chatApp').classList.contains('open-chat')"))
+    pg.click('#waHome .chat-row:has(.mid b:text-is("Rahul"))'); pg.wait_for_timeout(700); print('opened chat', ev("chatState().active"), 'room shown', ev("document.getElementById('chatApp').classList.contains('open-chat')"))
     pg.click('#chatHead button[title=More]'); print('room menu', ev("[...document.querySelectorAll('#cfPop button')].map(b=>b.textContent.trim())")); pg.screenshot(path='/tmp/m2.png')
     ev("cfPopClose();cfChatSettings()"); ev("csSet('wall','dark');csSet('font','l');csSet('enter',0)"); print('set', ev("JSON.stringify(csGet())+' '+document.getElementById('chatApp').dataset.wall"), 'chatKey enter off ok')
     ev("chatCloseSheet();cfContact()"); print('contact', ev("document.getElementById('cfSheet').textContent.replace(/\\s+/g,' ').slice(0,90)")); ev("chatCloseSheet()")
