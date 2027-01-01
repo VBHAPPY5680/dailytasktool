@@ -23,11 +23,11 @@ async def main():
         print('collapsed',v1,'reopened',v2)
         # search
         await pg.evaluate("sbFoldAll(true)")
-        await pg.fill('#sidebarSearch','period')
+        await pg.evaluate("document.getElementById('sidebarSearch').value='period';filterSidebarNav()")
         s = await pg.evaluate("[...document.querySelectorAll('#sidebarNav .sidebar-link')].filter(a=>a.offsetParent).map(a=>a.dataset.tool)")
         sc = await pg.evaluate("[...document.querySelectorAll('#sidebarNav .sidebar-cat')].filter(a=>a.offsetParent).map(a=>a.dataset.cat)")
         print('search period',s,sc)
-        await pg.fill('#sidebarSearch','')
+        await pg.evaluate("document.getElementById('sidebarSearch').value='';filterSidebarNav()")
         await pg.evaluate("filterSidebarNav()")
         # navigate opens category
         await pg.evaluate("sbFoldAll(true)")

@@ -4,7 +4,7 @@ Owner: Vikrant. Reply in **Hinglish**. Personal tool (not for his company). Live
 Backend: Supabase project `ilihekcqxmdcuctfodbw` (free tier -> can pause; if "Failed to fetch": Restore project). SQL lives in `supabase/` (`supabase_fix_login.sql` is idempotent; fixes RLS recursion errors).
 
 ## Standing rules from the user
-- Sidebar is the only navigation (no bottom nav). Keep Home simple. Login is mandatory (no guest mode).
+- (build 73) Sidebar is REMOVED (hidden in DOM, still the data source). Navigation = Home + 📚 Modules page (`modulesPanel`, tab in Account hub + topbar 📚 + ⋮ menu) + Home search (`xsRun`, modules+content). No bottom nav. Keep Home simple. Login is mandatory (no guest mode).
 - Admin-only features visible only to the owner; per-user tool permissions (ACC_GROUPS / canAccess); admin can create/edit/disable/delete accounts.
 - Ignore the old "polish list". Build zips only when asked. Files sent to user must be <= 30 MB.
 - Use `tools/release.sh` to ship: user wants changes live without manual upload.

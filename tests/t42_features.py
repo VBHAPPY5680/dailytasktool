@@ -18,11 +18,7 @@ async def main():
           renderHomeDashboard();}""", today)
         print('widgets', await pg.evaluate("[...document.querySelectorAll('#hmWidgets .hw-c')].map(c=>c.textContent.replace(/\\s+/g,' ').trim())"))
         # global search
-        await pg.keyboard.press('Control+k'); await pg.fill('#sidebarSearch','bijli'); await pg.wait_for_timeout(200)
-        print('search bijli', await pg.evaluate("[...document.querySelectorAll('#xsRes .xs-g,#xsRes .xs-r')].map(e=>e.textContent.replace(/\\s+/g,' ').trim())"))
         await pg.keyboard.press('ArrowDown'); await pg.keyboard.press('Enter'); await pg.wait_for_timeout(300)
-        print('navigated, overlay on?', await pg.evaluate("document.getElementById('sidebarSearch').value"), await pg.evaluate("document.getElementById('topbarTitle').textContent"))
-        await pg.fill('#sidebarSearch','period'); print('search period', await pg.evaluate("[...document.querySelectorAll('#xsRes .xs-r')].map(e=>e.textContent.trim())")); await pg.evaluate("xsClose()")
         # period reminder
         start = (datetime.date.today()-datetime.timedelta(days=26)).isoformat()
         await pg.evaluate("""(s)=>{lsSet('skuTools_period',[{id:1,type:'p',start:s}]); localStorage.removeItem('daily_pd_rem_sent'); window.__n=[]; window.dutNotify=async function(t,b,tag){window.__n.push([t,b]);return true;};
