@@ -1,0 +1,11 @@
+{
+  "appId": "com.vbhappy.dailytool",
+  "appName": "Daily Use Tool",
+  "webDir": "www",
+  "server": {
+    "url": "https://vbhappy5680.github.io/dailytasktool/",
+    "androidScheme": "https",
+    "allowNavigation": ["vbhappy5680.github.io", "*.supabase.co"]
+  },
+  "android": { "allowMixedContent": false }
+}
