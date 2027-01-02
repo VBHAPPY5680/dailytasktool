@@ -28,14 +28,17 @@ jobs:
           grep -c "android.permission" $M
       - name: App icon
         run: |
-          R=android/app/src/main/res
-          rm -rf $R/mipmap-anydpi-v26
-          for d in mdpi:48 hdpi:72 xhdpi:96 xxhdpi:144 xxxhdpi:192; do
-            n=${d%%:*}; s=${d##*:}
-            for f in ic_launcher ic_launcher_round ic_launcher_foreground; do
-              convert ../../public/icon-512.png -resize ${s}x${s} $R/mipmap-$n/$f.png
-            done
-          done
+          pip install pillow
+          python3 - <<'PY'
+          from PIL import Image
+          import os
+          R = 'android/app/src/main/res'
+          os.system('rm -rf ' + R + '/mipmap-anydpi-v26')
+          src = Image.open('../public/icon-512.png').convert('RGBA')
+          for n, s in [('mdpi', 48), ('hdpi', 72), ('xhdpi', 96), ('xxhdpi', 144), ('xxxhdpi', 192)]:
+              for f in ['ic_launcher', 'ic_launcher_round', 'ic_launcher_foreground']:
+                  src.resize((s, s), Image.LANCZOS).save(f'{R}/mipmap-{n}/{f}.png')
+          PY
       - run: npx cap sync android
       - name: Build debug APK
         working-directory: android_app/android
